@@ -1,0 +1,39 @@
+.admin-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+  padding: 2rem;
+}
+.admin-nav {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+.admin-nav a {
+  color: #b48a78;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+.admin-nav a:hover {
+  color: #a06c5a;
+}
+input, select, button {
+  margin: 0.2rem 0.5rem 0.2rem 0;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  border: 1px solid #eee;
+}
+button {
+  background: #b48a78;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #a06c5a;
+}

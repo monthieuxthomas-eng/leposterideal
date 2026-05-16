@@ -1,0 +1,19 @@
+{
+  "name": "lecadeauideal-server",
+  "version": "1.0.0",
+  "description": "API backend for Le Cadeau Idéal (Node.js + Express)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
